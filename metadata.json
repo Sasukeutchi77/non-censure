@@ -1,0 +1,6 @@
+{
+  "name": "Dark GPT",
+  "description": "DarkGPT — Assistant IA local souverain connecté directement à votre serveur Ollama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
